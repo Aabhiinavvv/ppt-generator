@@ -20,4 +20,6 @@ class Summarizer:
         response = query_engine.query("summarize this text into key points sutiable for powerpoint slides.")
         return response.response
 
+    
+
         
