@@ -1,0 +1,13 @@
+Quarter,Department,Revenue,Operating_Cost,Customer_Satisfaction_Percent
+Q1,Marketing,120000,15000,18.5
+Q1,Sales,185000,22000,24.2
+Q1,Customer Support,90000,12000,91.0
+Q2,Marketing,145000,18000,21.3
+Q2,Sales,215000,27000,27.8
+Q2,Customer Support,98000,14000,92.4
+Q3,Marketing,172000,21000,24.7
+Q3,Sales,248000,31000,30.1
+Q3,Customer Support,105000,15000,93.2
+Q4,Marketing,198000,24000,27.5
+Q4,Sales,276000,35000,32.6
+Q4,Customer Support,112000,16000,94.1
