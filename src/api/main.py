@@ -13,3 +13,14 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(router)
+
+@app.get("/")
+async def root():
+    return {"message":"Welcome To AI Slide Generator API"}
+
+if __name__ =="__main__":
+    uvicorn.run("src.api.main:app",host="127.0.0.1",port=8000,reload=True)
+    
+
